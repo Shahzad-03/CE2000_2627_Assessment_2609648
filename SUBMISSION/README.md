@@ -39,7 +39,7 @@ Any other URL shows a 404 page. The subject route only allows subjects from my l
 
 ## API
 
-I used the [Open Library API](https://openlibrary.org/developers/api). It's free and doesn't need an API key.
+I used the [Open Library API](https://openlibrary.org/developers/api).
 
 - `search.json` - for the search page
 - `subjects/{subject}.json` - for the home page and subject pages
