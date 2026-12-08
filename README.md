@@ -15,7 +15,7 @@ npm install
 npm start
 ```
 
-Then open the preview on port 3000 in Codio (or go to http://localhost:3000 if running it locally).
+Then open the preview on port 8080 in Codio (or go to http://localhost:8080 if running it locally).
 
 ## What I used
 
