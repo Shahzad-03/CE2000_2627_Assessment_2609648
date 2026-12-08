@@ -1,0 +1,31 @@
+<%- include('../partials/head') %>
+<%- include('../partials/navbar') %>
+
+<div class="hero text-white text-center py-5">
+    <div class="container">
+        <h1>Find your next book</h1>
+        <p class="lead">Search for books, browse subjects and save books to your reading list.</p>
+
+        <form action="/search" method="get" class="d-flex justify-content-center mt-4">
+            <input type="text" name="q" class="form-control w-50 me-2" placeholder="Search for a book or author" required>
+            <button type="submit" class="btn btn-warning">Search</button>
+        </form>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <h2>Browse by subject</h2>
+    <!-- loop through the subjects sent from the route -->
+    <% subjects.forEach(function (subject) { %>
+        <a href="/subject/<%= subject %>" class="btn btn-outline-dark m-1 text-capitalize"><%= subject.replace('_', ' ') %></a>
+    <% }); %>
+
+    <h2 class="mt-5">Popular fantasy books</h2>
+    <p id="loading">Loading...</p>
+    <div class="row" id="books"></div>
+</div>
+
+<%- include('../partials/footer') %>
+<script src="/js/home.js"></script>
+</body>
+</html>

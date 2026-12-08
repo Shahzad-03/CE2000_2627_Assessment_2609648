@@ -1,0 +1,33 @@
+<%- include('../partials/head') %>
+<%- include('../partials/navbar') %>
+
+<div class="container mt-4">
+    <!-- the book id from the url is stored here for book.js -->
+    <div id="book" data-id="<%= id %>"></div>
+
+    <p id="message">Loading...</p>
+
+    <div class="row d-none" id="details">
+        <div class="col-md-3">
+            <img id="cover" class="img-fluid shadow" src="" alt="Book cover">
+        </div>
+        <div class="col-md-9">
+            <h1 id="title"></h1>
+            <p class="lead">by <span id="author"></span></p>
+            <button class="btn btn-warning mb-3" id="saveBtn">Add to reading list</button>
+
+            <h4>Description</h4>
+            <p id="description"></p>
+
+            <p><strong>First published:</strong> <span id="published"></span></p>
+
+            <h4>Subjects</h4>
+            <div id="subjects"></div>
+        </div>
+    </div>
+</div>
+
+<%- include('../partials/footer') %>
+<script src="/js/book.js"></script>
+</body>
+</html>

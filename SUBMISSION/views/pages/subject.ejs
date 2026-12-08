@@ -1,0 +1,17 @@
+<%- include('../partials/head') %>
+<%- include('../partials/navbar') %>
+
+<div class="container mt-4">
+    <h1 class="text-capitalize"><%= title %> books</h1>
+
+    <!-- the subject is stored here so subject.js knows which books to get -->
+    <div id="subject" data-name="<%= subject %>"></div>
+
+    <p id="message">Loading...</p>
+    <div class="row" id="books"></div>
+</div>
+
+<%- include('../partials/footer') %>
+<script src="/js/subject.js"></script>
+</body>
+</html>
