@@ -10,7 +10,7 @@ The book data comes from the Open Library API. jQuery gets the data and adds it 
 ## How to run
 
 ```
-cd CE2000
+cd SUBMISSION
 npm install
 npm start
 ```
